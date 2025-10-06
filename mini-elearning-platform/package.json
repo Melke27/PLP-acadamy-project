@@ -1,0 +1,46 @@
+{
+  "name": "vibelearn-mini-elearning",
+  "version": "1.0.0",
+  "description": "A beautiful, responsive mini e-learning platform built with vanilla HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "start": "python -m http.server 8000",
+    "serve": "npx serve -p 3000",
+    "format": "prettier --write \"**/*.{html,css,js,md}\"",
+    "lint": "eslint *.js"
+  },
+  "keywords": [
+    "elearning",
+    "education",
+    "vanilla-js",
+    "html5",
+    "css3",
+    "responsive",
+    "dark-theme",
+    "local-storage",
+    "frontend",
+    "web-development"
+  ],
+  "author": "Melke27",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Melke27/PLP-acadamy-project.git"
+  },
+  "homepage": "https://github.com/Melke27/PLP-acadamy-project#readme",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^2.0.0",
+    "serve": "^14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

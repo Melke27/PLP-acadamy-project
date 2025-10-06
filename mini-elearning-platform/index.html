@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VibeLearn — Mini E‑Learning</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1 class="brand">VibeLearn</h1>
+      <div class="user-area">
+        <form id="login-form" class="login-form" autocomplete="on">
+          <input id="name-input" name="name" type="text" placeholder="Enter your name" aria-label="Your name" required />
+          <button type="submit" class="btn primary">Start</button>
+        </form>
+        <div id="user-info" class="user-info hidden" aria-live="polite">
+          <span class="hello">Hello, <strong id="username"></strong></span>
+          <button id="logout-btn" class="btn">Log out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel list" aria-labelledby="courses-heading">
+        <div class="panel-header">
+          <h2 id="courses-heading">Courses</h2>
+          <div class="panel-actions">
+            <input id="search" type="search" placeholder="Search courses" aria-label="Search courses" />
+          </div>
+        </div>
+        <ul id="course-list" class="course-list" role="list"></ul>
+      </section>
+
+      <section class="panel detail" aria-labelledby="detail-heading">
+        <div class="panel-header">
+          <h2 id="detail-heading">Course Details</h2>
+        </div>
+        <div id="course-detail" class="course-detail">
+          <div class="empty-state">
+            <p>Select a course to see its details.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Built for VibeCoding Week 1 • Local-first demo (no server required)</small>
+    </footer>
+
+    <noscript>
+      You need JavaScript enabled to use this app.
+    </noscript>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
+
